@@ -1,0 +1,87 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 700" role="img" aria-hidden="true">
+  <defs>
+    <radialGradient id="lemonBody" cx="38%" cy="32%" r="72%">
+      <stop offset="0%" stop-color="#FFF6C2"/>
+      <stop offset="42%" stop-color="#FFD93D"/>
+      <stop offset="100%" stop-color="#E8AE28"/>
+    </radialGradient>
+    <linearGradient id="leafA" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#B6E36A"/>
+      <stop offset="100%" stop-color="#5C9A32"/>
+    </linearGradient>
+    <linearGradient id="leafB" x1="0" y1="1" x2="1" y2="0">
+      <stop offset="0%" stop-color="#D4F08A"/>
+      <stop offset="100%" stop-color="#7CB342"/>
+    </linearGradient>
+    <filter id="pedestal" x="-30%" y="-30%" width="160%" height="160%">
+      <feDropShadow dx="0" dy="12" stdDeviation="10" flood-color="#5B4636" flood-opacity="0.12"/>
+    </filter>
+    <filter id="soft" x="-20%" y="-20%" width="140%" height="140%">
+      <feDropShadow dx="0" dy="8" stdDeviation="6" flood-color="#5B4636" flood-opacity="0.10"/>
+    </filter>
+  </defs>
+
+  <circle cx="118" cy="132" r="28" fill="#fff" opacity="0.55"/>
+  <circle cx="530" cy="168" r="18" fill="#fff" opacity="0.7"/>
+  <circle cx="96" cy="430" r="14" fill="#FFE7A0" opacity="0.9"/>
+  <circle cx="560" cy="390" r="22" fill="#fff" opacity="0.45"/>
+  <circle cx="470" cy="96" r="10" fill="#FFF3C4"/>
+
+  <g filter="url(#soft)">
+    <ellipse cx="150" cy="210" rx="28" ry="34" fill="url(#lemonBody)" transform="rotate(-18 150 210)"/>
+    <ellipse cx="132" cy="176" rx="14" ry="6" fill="url(#leafA)" transform="rotate(-50 132 176)"/>
+  </g>
+  <g filter="url(#soft)" transform="translate(470 250) rotate(16)">
+    <ellipse cx="0" cy="0" rx="26" ry="32" fill="url(#lemonBody)"/>
+    <ellipse cx="-16" cy="-28" rx="13" ry="5.5" fill="url(#leafB)" transform="rotate(-30 -16 -28)"/>
+  </g>
+
+  <g transform="translate(210 150)">
+    <g fill="#fff">
+      <ellipse cx="0" cy="-11" rx="5" ry="8"/>
+      <ellipse cx="0" cy="-11" rx="5" ry="8" transform="rotate(72)"/>
+      <ellipse cx="0" cy="-11" rx="5" ry="8" transform="rotate(144)"/>
+      <ellipse cx="0" cy="-11" rx="5" ry="8" transform="rotate(216)"/>
+      <ellipse cx="0" cy="-11" rx="5" ry="8" transform="rotate(288)"/>
+    </g>
+    <circle r="4" fill="#F5C542"/>
+  </g>
+  <g transform="translate(500 120) scale(0.8)">
+    <g fill="#fff">
+      <ellipse cx="0" cy="-11" rx="5" ry="8"/>
+      <ellipse cx="0" cy="-11" rx="5" ry="8" transform="rotate(72)"/>
+      <ellipse cx="0" cy="-11" rx="5" ry="8" transform="rotate(144)"/>
+      <ellipse cx="0" cy="-11" rx="5" ry="8" transform="rotate(216)"/>
+      <ellipse cx="0" cy="-11" rx="5" ry="8" transform="rotate(288)"/>
+    </g>
+    <circle r="4" fill="#F5C542"/>
+  </g>
+
+  <g transform="translate(120 520)">
+    <path d="M0 0 A26 26 0 0 1 26 26 L0 26 Z" fill="#FFE58A" stroke="#F5C542" stroke-width="3"/>
+    <path d="M4 16 H22" stroke="#fff" stroke-width="2"/>
+  </g>
+
+  <ellipse cx="320" cy="590" rx="168" ry="34" fill="#fff" filter="url(#pedestal)"/>
+  <ellipse cx="320" cy="574" rx="124" ry="22" fill="#FFF9EE"/>
+  <ellipse cx="320" cy="566" rx="92" ry="14" fill="#fff"/>
+
+  <g filter="url(#soft)">
+    <ellipse cx="318" cy="360" rx="148" ry="176" fill="url(#lemonBody)"/>
+    <ellipse cx="250" cy="300" rx="42" ry="78" fill="#fff" opacity="0.28"/>
+    <ellipse cx="318" cy="196" rx="18" ry="12" fill="#E2A820"/>
+    <ellipse cx="250" cy="168" rx="52" ry="20" fill="url(#leafA)" transform="rotate(-38 250 168)"/>
+    <ellipse cx="250" cy="168" rx="18" ry="3" fill="#4E8A2C" opacity="0.35" transform="rotate(-38 250 168)"/>
+    <ellipse cx="378" cy="156" rx="48" ry="18" fill="url(#leafB)" transform="rotate(26 378 156)"/>
+    <g transform="translate(410 150)">
+      <g fill="#fff">
+        <ellipse cx="0" cy="-16" rx="7" ry="12"/>
+        <ellipse cx="0" cy="-16" rx="7" ry="12" transform="rotate(72)"/>
+        <ellipse cx="0" cy="-16" rx="7" ry="12" transform="rotate(144)"/>
+        <ellipse cx="0" cy="-16" rx="7" ry="12" transform="rotate(216)"/>
+        <ellipse cx="0" cy="-16" rx="7" ry="12" transform="rotate(288)"/>
+      </g>
+      <circle r="6" fill="#F5C542"/>
+    </g>
+  </g>
+</svg>

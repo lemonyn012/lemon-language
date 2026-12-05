@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="zh-Hans">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>内容管理 · Lemon Language</title>
+  <meta name="robots" content="noindex,nofollow">
+  <link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="/css/styles.css">
+  <link rel="stylesheet" href="/css/admin.css">
+</head>
+<body class="admin-body">
+  <div class="admin-shell">
+    <header class="admin-header">
+      <div>
+        <p class="admin-kicker">Lemon Language</p>
+        <h1>内容管理</h1>
+      </div>
+      <div class="admin-header-actions">
+        <a class="btn btn-ghost" href="/">查看网站</a>
+        <button type="button" class="btn btn-ghost" id="btn-logout" hidden>退出登录</button>
+      </div>
+    </header>
+
+    <section id="panel-gate" class="admin-card" hidden>
+      <h2 id="gate-title">登录</h2>
+      <p id="gate-help" class="admin-help"></p>
+      <form id="gate-form" class="admin-form">
+        <label class="admin-field">
+          <span>管理密码</span>
+          <input type="password" id="gate-password" name="password" autocomplete="new-password" required minlength="8" placeholder="至少 8 位">
+        </label>
+        <p id="gate-error" class="admin-error" hidden></p>
+        <button type="submit" class="btn btn-primary" id="gate-submit">继续</button>
+      </form>
+    </section>
+
+    <section id="panel-app" hidden>
+      <div class="admin-toolbar">
+        <button type="button" class="btn btn-primary" id="btn-new">添加内容</button>
+        <p class="admin-help" id="list-count"></p>
+      </div>
+
+      <div id="editor" class="admin-card" hidden>
+        <h2 id="editor-title">添加内容</h2>
+        <form id="editor-form" class="admin-form">
+          <div class="admin-grid">
+            <label class="admin-field">
+              <span>编号 id（可留空自动生成）</span>
+              <input type="text" id="f-id" name="id" pattern="[A-Za-z0-9][A-Za-z0-9_-]{0,63}" placeholder="例如 ep03 或 mr-d7">
+            </label>
+            <label class="admin-field">
+              <span>分区</span>
+              <select id="f-section" name="section" required>
+                <option value="videos">视频</option>
+                <option value="listening">听力</option>
+                <option value="reading">阅读</option>
+                <option value="speaking">口语</option>
+                <option value="writing">写作</option>
+                <option value="exams">考试</option>
+                <option value="resources">资源</option>
+                <option value="morning">晨读（同时出现在阅读和口语）</option>
+              </select>
+            </label>
+            <label class="admin-field">
+              <span>学习语言</span>
+              <select id="f-lang" name="targetLanguage" required>
+                <option value="en">英语</option>
+                <option value="ja">日语</option>
+                <option value="ko">韩语</option>
+                <option value="es">西班牙语</option>
+                <option value="zh">中文</option>
+              </select>
+            </label>
+            <label class="admin-field">
+              <span>难度</span>
+              <select id="f-level" name="level" required>
+                <option value="beginner">初级</option>
+                <option value="intermediate">中级</option>
+                <option value="advanced">高级</option>
+                <option value="all">全部 / 考试介绍</option>
+              </select>
+            </label>
+            <label class="admin-field admin-span-2">
+              <span>标题</span>
+              <input type="text" id="f-title" name="title" required>
+            </label>
+            <label class="admin-field admin-span-2">
+              <span>简介</span>
+              <textarea id="f-description" name="description" rows="3"></textarea>
+            </label>
+            <label class="admin-field admin-span-2">
+              <span>链接（YouTube / B站 等完整网址，没有就填「待补充」）</span>
+              <input type="text" id="f-link" name="link" value="待补充" required>
+            </label>
+            <label class="admin-field">
+              <span>类型（可选）</span>
+              <input type="text" id="f-type" name="type" placeholder="video / 晨读 / exam">
+            </label>
+            <label class="admin-field">
+              <span>日期 YYYY-MM-DD（可选）</span>
+              <input type="date" id="f-date" name="date">
+            </label>
+            <label class="admin-field">
+              <span>第几天 day（可选）</span>
+              <input type="number" id="f-day" name="day" min="1" step="1">
+            </label>
+            <label class="admin-field">
+              <span>时长秒数（可选）</span>
+              <input type="number" id="f-duration" name="durationSec" min="1" step="1">
+            </label>
+            <label class="admin-field admin-span-2">
+              <span>正文（可选，文章内容）</span>
+              <textarea id="f-body" name="body" rows="6" placeholder="可以粘贴文章正文"></textarea>
+            </label>
+          </div>
+          <p id="editor-error" class="admin-error" hidden></p>
+          <div class="admin-actions">
+            <button type="submit" class="btn btn-primary" id="editor-save">保存</button>
+            <button type="button" class="btn btn-ghost" id="editor-cancel">取消</button>
+          </div>
+        </form>
+      </div>
+
+      <div class="admin-card">
+        <h2>已发布内容</h2>
+        <div id="list" class="admin-list"></div>
+      </div>
+    </section>
+  </div>
+  <script src="/js/admin.js"></script>
+</body>
+</html>
